@@ -6,9 +6,9 @@ title: Centrifire Privacy Policy
 
 **Last updated:** 11 December 2026
 
-This privacy policy explains what information the mobile game **Centrifire** ("the game") collects, why, who it is shared with, and what choices you have. The game is made by **From Ashes Studios** ("we", "us"). From Ashes Studios is an independent developer based in the Netherlands and is the data controller for the information described below.
+This privacy policy explains what information the mobile game **Centrifire** ("the game") collects, why, who it is shared with, and what choices you have. The game is made by **From Ashes Games** ("we", "us"). From Ashes Games is an independent developer based in the Netherlands and is the data controller for the information described below.
 
-If you have any questions, contact us at **fromashesstudios@gmail.com**.
+If you have any questions, contact us at **development.fromashesgames@gmail.com**.
 
 ## Summary
 
@@ -136,14 +136,14 @@ In the game you can:
 - change your ad consent with **Privacy options** in the settings;
 - sign out of the cloud save in the settings.
 
-To use any other right, email **fromashesstudios@gmail.com**. We will answer within 30 days. If you are in the EEA or UK, you also have the right to complain to your local data protection authority.
+To use any other right, email **development.fromashesgames@gmail.com**. We will answer within 30 days. If you are in the EEA or UK, you also have the right to complain to your local data protection authority.
 
 ## 7. Deleting your account and data
 
 You can ask us to delete your Centrifire account and all data linked to it at any time, without having to reinstall the game:
 
 1. **In the game (immediate):** Settings > **Delete my data**. This deletes your cloud save and your Centrifire account right away, and clears all game data on your device.
-2. **By email (if you no longer have the game installed):** send a message to **fromashesstudios@gmail.com** with the subject "Delete my Centrifire data" and your Google Play Games gamer tag. Because we do not know your email address, we may ask you for a screenshot of your Google Play Games profile to confirm the account is yours. We delete your Firebase account and cloud save (account IDs, gamer tag and game progress) within 30 days and confirm by replying to your email. Analytics data is not linked to your account and is deleted automatically after the retention period above. We do not keep any other data after deletion, unless the law requires us to keep records of purchases.
+2. **By email (if you no longer have the game installed):** send a message to **development.fromashesgames@gmail.com** with the subject "Delete my Centrifire data" and your Google Play Games gamer tag. Because we do not know your email address, we may ask you for a screenshot of your Google Play Games profile to confirm the account is yours. We delete your Firebase account and cloud save (account IDs, gamer tag and game progress) within 30 days and confirm by replying to your email. Analytics data is not linked to your account and is deleted automatically after the retention period above. We do not keep any other data after deletion, unless the law requires us to keep records of purchases.
 
 Purchases made through Google Play, and your achievements and leaderboard scores in Google Play Games, are held by Google. You can manage or delete them in your Google Play Games profile and at [myaccount.google.com](https://myaccount.google.com).
 
@@ -151,7 +151,7 @@ Data stored only on your device is deleted when you clear the app's storage or u
 
 ## 8. Children
 
-Centrifire is not directed at children under 13 (or the minimum age in your country, which is 16 in some EU countries). We do not knowingly collect personal information from children. If you believe a child has given us personal information, contact us at **fromashesstudios@gmail.com** and we will delete it.
+Centrifire is not directed at children under 13 (or the minimum age in your country, which is 16 in some EU countries). We do not knowingly collect personal information from children. If you believe a child has given us personal information, contact us at **development.fromashesgames@gmail.com** and we will delete it.
 
 ## 9. Security
 
@@ -167,6 +167,6 @@ We may update this policy when the game or the law changes. We will change the "
 
 ## 12. Contact
 
-**From Ashes Studios**
+**From Ashes Games**
 Linne, the Netherlands
-Email: **fromashesstudios@gmail.com**
+Email: **development.fromashesgames@gmail.com**

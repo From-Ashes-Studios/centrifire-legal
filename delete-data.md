@@ -4,14 +4,14 @@ title: Delete your Centrifire data
 
 # Delete your Centrifire account and data
 
-**Centrifire** by **From Ashes Studios**
+**Centrifire** by **From Ashes Games**
 
 You can ask us to delete your Centrifire account and all cloud data linked to it at any time.
 
 ## How to request deletion
 
 - **In the game (immediate):** open Settings and tap **Delete my data**, then confirm. Your cloud save and account are deleted right away, and all game data on your device is cleared.
-- **By email (if the game is no longer installed):** send a message to **fromashesstudios@gmail.com** with the subject "Delete my Centrifire data" and your Google Play Games gamer tag. Because we do not know your email address, we may ask you for a screenshot of your Google Play Games profile to confirm the account is yours. We handle email requests within 30 days and confirm by replying to your email.
+- **By email (if the game is no longer installed):** send a message to **development.fromashesgames@gmail.com** with the subject "Delete my Centrifire data" and your Google Play Games gamer tag. Because we do not know your email address, we may ask you for a screenshot of your Google Play Games profile to confirm the account is yours. We handle email requests within 30 days and confirm by replying to your email.
 
 ## What we delete
 
